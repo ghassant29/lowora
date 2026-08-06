@@ -1,0 +1,460 @@
+[
+  {
+    "id": "chatgpt_plus",
+    "category": "AI Tools",
+    "name": "ChatGPT Plus",
+    "description": "ChatGPT Plus subscription option with onboarding and prompt workflow pack.",
+    "stock": 25,
+    "specs": [
+      "GPT 5.5 access where available",
+      "Faster responses than free plan",
+      "Advanced tools support where available",
+      "Codex support where available",
+      "Image generation support where available",
+      "Prompt workflow pack included",
+      "Setup and usage guidance included"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 3.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 8.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 15.0
+      },
+      {
+        "id": "12m",
+        "label": "12 Months",
+        "price": 28.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 5,
+        "price": 2.5
+      },
+      {
+        "min_qty": 10,
+        "price": 2.0
+      }
+    ]
+  },
+  {
+    "id": "chatgpt_pro",
+    "category": "AI Tools",
+    "name": "ChatGPT Pro",
+    "description": "ChatGPT Pro subscription option with advanced AI workflow templates.",
+    "stock": 10,
+    "specs": [
+      "Higher usage limits than Plus where available",
+      "GPT 5.5 Pro-level model access where available",
+      "Codex support where available",
+      "Image generation support where available",
+      "Advanced reasoning workflow templates",
+      "Priority setup support",
+      "Usage guide included"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 8.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 22.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 42.0
+      },
+      {
+        "id": "12m",
+        "label": "12 Months",
+        "price": 80.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 3,
+        "price": 7.0
+      },
+      {
+        "min_qty": 5,
+        "price": 6.0
+      }
+    ]
+  },
+  {
+    "id": "claude_pro",
+    "category": "AI Tools",
+    "name": "Claude Pro",
+    "description": "Claude Pro subscription option with productivity workflow pack.",
+    "stock": 20,
+    "specs": [
+      "Claude Pro access where available",
+      "Higher message limits than free plan",
+      "Long-context writing and research workflows",
+      "Prompt pack included",
+      "Setup and onboarding support"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 3.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 8.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 15.0
+      },
+      {
+        "id": "12m",
+        "label": "12 Months",
+        "price": 28.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 5,
+        "price": 2.5
+      },
+      {
+        "min_qty": 10,
+        "price": 2.0
+      }
+    ]
+  },
+  {
+    "id": "claude_max",
+    "category": "AI Tools",
+    "name": "Claude Max",
+    "description": "Claude Max subscription option with advanced workflow configuration.",
+    "stock": 8,
+    "specs": [
+      "Claude Max access where available",
+      "Higher limits than Claude Pro where available",
+      "Advanced research and coding workflow templates",
+      "Priority onboarding",
+      "Setup and usage guidance included"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 40.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 110.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 210.0
+      },
+      {
+        "id": "12m",
+        "label": "12 Months",
+        "price": 400.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 3,
+        "price": 38.0
+      },
+      {
+        "min_qty": 5,
+        "price": 35.0
+      }
+    ]
+  },
+  {
+    "id": "capcut_pro",
+    "category": "Video",
+    "name": "CapCut Pro",
+    "description": "CapCut Pro subscription option with template pack and editing workflow notes.",
+    "stock": 35,
+    "specs": [
+      "CapCut Pro features where available",
+      "Premium template workflow notes",
+      "Export settings guide",
+      "Caption style guide",
+      "Setup support included"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 2.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 5.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 9.0
+      },
+      {
+        "id": "12m",
+        "label": "12 Months",
+        "price": 16.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 5,
+        "price": 1.5
+      },
+      {
+        "min_qty": 10,
+        "price": 1.0
+      }
+    ]
+  },
+  {
+    "id": "adobe_cc",
+    "category": "Design",
+    "name": "Adobe Creative Cloud Ready Account",
+    "description": "Adobe Creative Cloud ready account option with setup support.",
+    "stock": 40,
+    "specs": [
+      "Creative Cloud apps access where available",
+      "Ready account delivery details after order",
+      "4000 creative credits included where available",
+      "Works on 2 devices where available",
+      "No interruption subscription support",
+      "Install and login guidance",
+      "Creator workflow templates",
+      "Support included"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 2.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 6.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 15.0
+      },
+      {
+        "id": "12m",
+        "label": "1 Year",
+        "price": 30.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 5,
+        "price": 1.5
+      },
+      {
+        "min_qty": 10,
+        "price": 1.0
+      }
+    ]
+  },
+  {
+    "id": "higgsfield_ai",
+    "category": "Video",
+    "name": "Higgsfield Plus",
+    "description": "Higgsfield Plus video and image generation subscription option at about half of the listed monthly price.",
+    "stock": 35,
+    "specs": [
+      "Higgsfield Plus access where available",
+      "Video and image generation tools where available",
+      "All-model access where available",
+      "Creative credits included where available",
+      "Creator workflow prompts included",
+      "Short-form video idea pack",
+      "Setup and login guidance",
+      "Support included"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 19.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 52.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 99.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 5,
+        "price": 17.0
+      },
+      {
+        "min_qty": 10,
+        "price": 15.0
+      }
+    ]
+  },
+  {
+    "id": "nova_creator_pack",
+    "category": "Packages",
+    "name": "Nova Creator Pack",
+    "description": "All-in-one creator package for AI writing, image generation, design, and short-form video.",
+    "stock": 20,
+    "specs": [
+      "ChatGPT Plus option",
+      "Claude Pro option",
+      "CapCut Pro option",
+      "Adobe Creative Cloud ready account option",
+      "Adobe 4000 creative credits where available",
+      "2-device Adobe setup guidance",
+      "Creator templates and prompt pack included",
+      "Support included"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 6.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 16.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 30.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 3,
+        "price": 5.0
+      },
+      {
+        "min_qty": 5,
+        "price": 4.0
+      }
+    ]
+  },
+  {
+    "id": "quantum_ai_pack",
+    "category": "Packages",
+    "name": "Quantum AI Pack",
+    "description": "Premium AI package for heavy users who want advanced chat, coding, reasoning, and image tools.",
+    "stock": 12,
+    "specs": [
+      "ChatGPT Pro option",
+      "Claude Max option",
+      "Codex support where available",
+      "Image generation support where available",
+      "Advanced reasoning workflow templates",
+      "Research, coding, and automation prompt pack",
+      "Priority setup support"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 35.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 95.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 180.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 3,
+        "price": 32.0
+      },
+      {
+        "min_qty": 5,
+        "price": 30.0
+      }
+    ]
+  },
+  {
+    "id": "eclipse_business_pack",
+    "category": "Packages",
+    "name": "Eclipse Business Pack",
+    "description": "Work package for teams that need AI productivity, creative tools, and content production.",
+    "stock": 15,
+    "specs": [
+      "ChatGPT Pro option",
+      "Claude Pro option",
+      "Adobe Creative Cloud ready account option",
+      "CapCut Pro option",
+      "Codex support where available",
+      "Business writing and outreach prompt pack",
+      "Content production workflow templates",
+      "Priority support included"
+    ],
+    "variants": [
+      {
+        "id": "1m",
+        "label": "1 Month",
+        "price": 10.0
+      },
+      {
+        "id": "3m",
+        "label": "3 Months",
+        "price": 27.0
+      },
+      {
+        "id": "6m",
+        "label": "6 Months",
+        "price": 50.0
+      }
+    ],
+    "bulk_pricing": [
+      {
+        "min_qty": 3,
+        "price": 9.0
+      },
+      {
+        "min_qty": 5,
+        "price": 8.0
+      }
+    ]
+  }
+]

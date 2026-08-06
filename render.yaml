@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: lowora-telegram-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        value: "1293010988"
+      - key: SUPPORT_USERNAME
+        value: "@cobragass"
+      - key: CHANNEL_URL
+        value: "https://t.me/lowora_bot"
+      - key: BSC_USDT_ADDRESS
+        value: "0x09301ED50A02e97D79AbC2B43b3731357933b123"
+      - key: DATABASE_PATH
+        value: "lowora.sqlite3"
